@@ -20,7 +20,7 @@ export default function Home() {
             Tailwind CSS v4
           </div>
         </div>
-        <button className="mt-6 w-full rounded-lg bg-blue-600 px-6 py-3 font-semibold text-white transition duration-200 hover:bg-blue-700">
+        <button className="mt-6 w-full rounded-lg bg-red-600 px-6 py-3 font-semibold text-white transition duration-200 hover:bg-red-700">
           Get Started
         </button>
       </div>
